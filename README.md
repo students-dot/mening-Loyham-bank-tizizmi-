@@ -1,3 +1,4 @@
+
 class Account:
     def init(self, owner, balance=0, status="user"):
         self.__owner = owner
